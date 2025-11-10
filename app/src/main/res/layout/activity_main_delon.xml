@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@android:color/white"
+    android:padding="20dp">
+
+    <TextView
+        android:text="GAJI KARYAWAN"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        android:textColor="@android:color/black" />
+
+    <!-- Baris 1 -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="24dp">
+
+        <!-- Tombol Gaji -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_marginEnd="24dp">
+
+            <ImageButton
+                android:id="@+id/btn_gaji_delon"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/btn_round_background"
+                android:src="@drawable/ic_gaji"
+                android:tint="@android:color/white" />
+
+            <TextView
+                android:text="Gaji Pegawai"
+                android:textColor="@android:color/black"
+                android:layout_marginTop="8dp"
+                android:textSize="14sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+
+        <!-- Tombol Petunjuk -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ImageButton
+                android:id="@+id/btn_petunjuk_delon"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/btn_round_background"
+                android:src="@drawable/ic_petunjuk"
+                android:tint="@android:color/white" />
+
+            <TextView
+                android:text="Petunjuk"
+                android:textColor="@android:color/black"
+                android:layout_marginTop="8dp"
+                android:textSize="14sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Baris 2 -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="24dp">
+
+        <!-- Tombol Tentang -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_marginEnd="24dp">
+
+            <ImageButton
+                android:id="@+id/btn_tentang_delon"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/btn_round_background"
+                android:src="@drawable/ic_tentang"
+                android:tint="@android:color/white" />
+
+            <TextView
+                android:text="Tentang"
+                android:textColor="@android:color/black"
+                android:layout_marginTop="8dp"
+                android:textSize="14sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+
+        <!-- Tombol Exit -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ImageButton
+                android:id="@+id/btn_exit_delon"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/btn_round_background"
+                android:src="@drawable/ic_exit"
+                android:tint="@android:color/white" />
+
+            <TextView
+                android:text="Exit"
+                android:textColor="@android:color/black"
+                android:layout_marginTop="8dp"
+                android:textSize="14sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView
+        android:text="www.delon.com"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_marginTop="40dp"
+        android:textColor="@color/purple_500" />
+</LinearLayout>

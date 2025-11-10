@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="18dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/title_gaji_delon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/title_gaji"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingBottom="12dp" />
+
+        <EditText
+            android:id="@+id/et_nik_delon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_nik" />
+
+        <EditText
+            android:id="@+id/et_nama_delon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_nama"
+            android:layout_marginTop="8dp" />
+
+        <EditText
+            android:id="@+id/et_gajipokok_delon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_gajipokok"
+            android:inputType="number"
+            android:layout_marginTop="8dp"/>
+
+        <EditText
+            android:id="@+id/et_tunjanganjabatan_delon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_tunjanganjabatan"
+            android:inputType="number"
+            android:layout_marginTop="8dp"/>
+
+        <EditText
+            android:id="@+id/et_jumlahhari_delon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_jumlahhari"
+            android:inputType="number"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/btn_hitung_delon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_hitung"
+            android:layout_marginTop="12dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="12dp" />
+
+        <TextView
+            android:id="@+id/tv_tunjangan_makan_delon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/result_tunjangan_makan"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tv_tunjangan_transport_delon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/result_tunjangan_transport"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tv_gaji_kotor_delon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/result_gaji_kotor"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tv_gaji_bersih_delon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/result_gaji_bersih"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+</ScrollView>

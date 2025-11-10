@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gaji Karyawan Delon</string>
+    <string name="title_main">GAJI KARYAWAN</string>
+    <string name="btn_gaji">Gaji Pegawai</string>
+    <string name="btn_petunjuk">Petunjuk Penggunaan</string>
+    <string name="btn_tentang">Tentang Aplikasi</string>
+    <string name="btn_exit">Exit</string>
+
+    <string name="title_gaji">FORM GAJI KARYAWAN</string>
+    <string name="hint_nik">Nomor Induk Karyawan</string>
+    <string name="hint_nama">Nama Karyawan</string>
+    <string name="hint_gajipokok">Gaji Pokok (contoh: 3000000)</string>
+    <string name="hint_tunjanganjabatan">Tunjangan Jabatan (contoh: 500000)</string>
+    <string name="hint_jumlahhari">Jumlah Hari Kerja (angka)</string>
+    <string name="btn_hitung">HITUNG</string>
+
+    <string name="result_tunjangan_makan">Tunjangan Makan: -</string>
+    <string name="result_tunjangan_transport">Tunjangan Transport: -</string>
+    <string name="result_gaji_kotor">Gaji Kotor: -</string>
+    <string name="result_gaji_bersih">Gaji Bersih: -</string>
+
+    <string name="title_petunjuk">PETUNJUK PENGGUNAAN</string>
+    <string name="text_petunjuk_content">1. Jalankan Aplikasi\n2. Pilih Icon Gaji Pegawai untuk menjalankan simulasi\n3. Isi Nomor Induk, Nama, Gaji Pokok, Tunjangan Jabatan, Jumlah Hari Kerja\n4. Tekan HITUNG untuk melihat hasil\n5. Kembali ke menu utama dengan tombol Kembali</string>
+    <string name="btn_kembali">Kembali</string>
+
+    <string name="title_tentang">TENTANG APLIKASI</string>
+    <string name="text_tentang_content">Salary Counting Versi 1.0\n\nBy: UAS Universitas Hang Tuah\nPekanbaru\n\nEmail: Delondgh22@gmail.com</string>
+</resources>
